@@ -1,0 +1,53 @@
+{
+  "format": "ai-review-v1",
+  "name": "Application review pilot",
+  "owner": "Programme office",
+  "purpose": "Assess the proposed use of synthetic examples in a workflow intended to influence eligibility decisions. Check the planned oversight model.",
+  "date": "2026-09-30",
+  "next": "2026-12-15",
+  "notes": "Keep the pilot on hold. The programme office should demonstrate how reviewers can overturn an eligibility recommendation before it affects a person. Record the test result and reassess the workflow.",
+  "answers": {
+    "data": 0,
+    "channel": 0,
+    "retention": 0,
+    "impact": 3,
+    "oversight": 3,
+    "quality": 1,
+    "review": 0,
+    "leak": 0
+  },
+  "controls": {
+    "data": {
+      "status": "Unverified",
+      "evidence": ""
+    },
+    "channel": {
+      "status": "Unverified",
+      "evidence": ""
+    },
+    "retention": {
+      "status": "Unverified",
+      "evidence": ""
+    },
+    "impact": {
+      "status": "Unverified",
+      "evidence": ""
+    },
+    "oversight": {
+      "status": "Unverified",
+      "evidence": ""
+    },
+    "quality": {
+      "status": "Unverified",
+      "evidence": ""
+    },
+    "review": {
+      "status": "Verified",
+      "evidence": "GOV-18 · simulated impact review"
+    },
+    "leak": {
+      "status": "Unverified",
+      "evidence": ""
+    }
+  }
+}
